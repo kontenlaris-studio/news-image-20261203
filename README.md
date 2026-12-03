@@ -1,3 +1,19 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280">
+
+# news-image-20261203
+
+Kim rolls into Beijing — first state visit since 1982.
+
+[![Language](https://img.shields.io/badge/Language-Python-0A1931?style=for-the-badge&labelColor=FF7A00)](https://github.com/kontenlaris-studio/news-image-20261203)
+[![License](https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00)](https://github.com/kontenlaris-studio/news-image-20261203/blob/main/LICENSE)
+[![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00)](https://github.com/kontenlaris-studio)
+
+</div>
+
+---
+
 [![competition](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![rank](https://make.fun/badge/news-image-20261203/kontenlaris-studio/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/kontenlaris-studio/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
